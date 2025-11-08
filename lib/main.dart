@@ -1,4 +1,5 @@
 import 'package:cleanarchi/core/constants/palette.dart';
+import 'package:cleanarchi/core/service_locator.dart';
 import 'package:cleanarchi/features/show_news/presentation/pages/home_page.dart';
 import 'package:cleanarchi/features/show_news/presentation/pages/news_view_page.dart';
 import 'package:cleanarchi/service_locator.dart';

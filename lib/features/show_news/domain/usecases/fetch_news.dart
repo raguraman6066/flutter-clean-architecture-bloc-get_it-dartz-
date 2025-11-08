@@ -1,4 +1,5 @@
 import 'package:cleanarchi/core/failures_successes/failures.dart';
+import 'package:cleanarchi/core/service_locator.dart';
 import 'package:cleanarchi/features/show_news/domain/entities/news_info.dart';
 import 'package:cleanarchi/features/show_news/domain/repositories/fetch_repo_contract.dart';
 import 'package:dartz/dartz.dart';
@@ -13,8 +14,7 @@ Use Cases → Define business actions that your app can perform using the entiti
  */
 
 class FetchNewsUseCases {
-  final FetchRepo fetchRepo;
-  FetchNewsUseCases({required this.fetchRepo});
+  final FetchRepo fetchRepo = sl<FetchRepo>();
   Future<Either<Failure, List<NewsInfo>>> fetchNews(String? searchText) {
     //we do validation logics here
     /**
